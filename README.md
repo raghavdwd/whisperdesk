@@ -2,9 +2,28 @@
 
 WhisperDesk is an unofficial Linux desktop app for WhatsApp Web. The Rust app uses Linux’s WebKitGTK engine and opens the real WhatsApp Web page. Link your account on the sign-in screen. WebKit stores the session and cache in a dedicated profile on this PC.
 
-## Run the release binary
+## Install on x86-64 Linux
 
-Download `whisperdesk` from [GitHub Releases](https://github.com/raghavdwd/whisperdesk/releases/latest). The binary was built on Omarchy for x86-64 Linux and needs GTK 3 and WebKitGTK 4.1. On Arch or Omarchy the package names are `gtk3` and `webkit2gtk-4.1`. If the binary is incompatible with your distribution, build from source below.
+Download the package for your distribution from [GitHub Releases](https://github.com/raghavdwd/whisperdesk/releases/latest). Run the install command from the download directory.
+
+| Distribution | Package | Install |
+| --- | --- | --- |
+| Debian or Ubuntu | `.deb` | `sudo apt install ./whisperdesk_0.1.2_amd64.deb` |
+| Fedora | `.rpm` | `sudo dnf install ./whisperdesk-0.1.2-1.x86_64.rpm` |
+| Arch Linux or Omarchy | `.pkg.tar.zst` | `sudo pacman -U ./whisperdesk-0.1.2-1-x86_64.pkg.tar.zst` |
+
+To run the AppImage, make it executable and launch it.
+
+```sh
+chmod +x WhisperDesk-0.1.2-x86_64.AppImage
+./WhisperDesk-0.1.2-x86_64.AppImage
+```
+
+The AppImage bundles WebKitGTK and accepts `--appimage-extract-and-run` on systems where FUSE is unavailable. To use low-memory mode, append `--low-memory`.
+
+## Run the standalone binary
+
+The standalone `whisperdesk` executable needs GTK 3 and WebKitGTK 4.1. On Arch or Omarchy the runtime packages are `gtk3` and `webkit2gtk-4.1`.
 
 ```sh
 chmod +x whisperdesk
