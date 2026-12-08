@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=WhisperDesk
+Comment=Open WhatsApp Web in a desktop window
+Exec=whisperdesk
+Icon=internet-chat
+Terminal=false
+Categories=Network;InstantMessaging;
+StartupNotify=true
+Actions=LowMemory;
+
+[Desktop Action LowMemory]
+Name=Open in low-memory mode
+Exec=whisperdesk --low-memory
