@@ -4,7 +4,7 @@ WhisperDesk is an unofficial Linux desktop app for WhatsApp Web. The Rust app us
 
 ## Run the release binary
 
-Download `whisperdesk` from [GitHub Releases](../../releases/latest). The binary was built on Omarchy for x86-64 Linux and needs GTK 3 and WebKitGTK 4.1. On Arch or Omarchy the package names are `gtk3` and `webkit2gtk-4.1`. If the binary is incompatible with your distribution, build from source below.
+Download `whisperdesk` from [GitHub Releases](https://github.com/raghavdwd/whisperdesk/releases/latest). The binary was built on Omarchy for x86-64 Linux and needs GTK 3 and WebKitGTK 4.1. On Arch or Omarchy the package names are `gtk3` and `webkit2gtk-4.1`. If the binary is incompatible with your distribution, build from source below.
 
 ```sh
 chmod +x whisperdesk
